@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ハジメシ 特定商取引法に基づく表記</title>
+<style>
+  :root {
+    --ink: #2b2118;
+    --sub: #6b5d4f;
+    --accent: #d9772f;
+    --accent-soft: #fbf1e6;
+    --line: #ece3d8;
+    --bg: #fffdfa;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+                 "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+    letter-spacing: 0.01em;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+  }
+  header.hero {
+    background: linear-gradient(160deg, #fff7ee 0%, #fdeede 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 44px 20px 36px;
+    text-align: center;
+  }
+  header.hero .badge {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  header.hero h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 800;
+  }
+  header.hero p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 14px;
+  }
+  .meta {
+    max-width: 760px;
+    margin: 24px auto 0;
+    padding: 0 20px;
+    color: var(--sub);
+    font-size: 13px;
+  }
+  .meta span { display: inline-block; margin-right: 16px; }
+  .lead {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-top: 28px;
+    font-size: 15px;
+  }
+  .lead p { margin: 0 0 10px; }
+  .lead p:last-child { margin-bottom: 0; }
+  nav.toc {
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-top: 22px;
+  }
+  nav.toc h2 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: var(--accent);
+    letter-spacing: 0.06em;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding-left: 1.3em;
+    columns: 2;
+    column-gap: 28px;
+    font-size: 14px;
+  }
+  nav.toc li { margin-bottom: 4px; break-inside: avoid; }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+  section {
+    margin-top: 34px;
+    scroll-margin-top: 16px;
+  }
+  section h2 {
+    font-size: 19px;
+    font-weight: 800;
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-soft);
+  }
+  section h2 .num {
+    color: var(--accent);
+    margin-right: 10px;
+    font-variant-numeric: tabular-nums;
+  }
+  section h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 22px 0 8px;
+    color: var(--ink);
+  }
+  p { margin: 0 0 12px; }
+  ul, ol.body { margin: 0 0 12px; padding-left: 1.4em; }
+  li { margin-bottom: 6px; }
+  .muted { color: var(--sub); font-size: 14px; }
+  .note {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 14px;
+  }
+  .placeholder {
+    background: #fff3d6;
+    border: 1px dashed #e0a93b;
+    border-radius: 6px;
+    padding: 1px 7px;
+    font-weight: 700;
+    color: #8a5a00;
+    white-space: nowrap;
+  }
+  .future {
+    background: #f3eef6;
+    border: 1px dashed #b79fce;
+    border-radius: 6px;
+    padding: 1px 7px;
+    font-weight: 700;
+    color: #6b4d8a;
+    white-space: nowrap;
+  }
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 14px;
+    font-size: 14px;
+    min-width: 480px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent-soft);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  table.kv th { width: 34%; }
+  td .small { color: var(--sub); font-size: 13px; }
+  .pill {
+    display: inline-block;
+    background: #eef6ee;
+    color: #2f7d3a;
+    border: 1px solid #cfe6d0;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+  .pill.none {
+    background: #f3eef6;
+    color: #6b4d8a;
+    border-color: #ddd0e6;
+  }
+  footer.foot {
+    margin-top: 48px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    color: var(--sub);
+    font-size: 13px;
+    text-align: center;
+  }
+  a { color: var(--accent); }
+  @media (max-width: 560px) {
+    body { font-size: 15px; }
+    nav.toc ol { columns: 1; }
+    header.hero h1 { font-size: 22px; }
+    table.kv th { width: 40%; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="badge">ACT ON SPECIFIED COMMERCIAL TRANSACTIONS</span>
+  <h1>特定商取引法に基づく表記</h1>
+  <p>電子レンジレシピアプリ「ハジメシ」</p>
+</header>
+
+<div class="meta">
+  <span>制定・施行日：<span class="placeholder">2026年6月28日</span></span>
+  <span>最終改定日：<span class="placeholder">2026年6月28日</span></span>
+</div>
+
+<div class="wrap">
+
+  <div class="lead">
+    <p><span class="placeholder">西村涼太郎</span>（以下「当方」といいます。）は、スマートフォン向けアプリケーション「ハジメシ」（以下「本アプリ」といいます。）を、個人で運営しています。</p>
+    <p><strong>本アプリは現在、全機能を無料で提供しており、アプリ内課金・有料販売・広告掲載・第三者によるトラッキングを一切行っていません。</strong>そのため、現時点では特定商取引法（特定商取引に関する法律）に基づく表示義務は生じません。本ページは、その旨を明らかにするとともに、将来、有料サービスを開始した場合に表示する事項をあらかじめお知らせするために掲載しています。</p>
+  </div>
+
+  <nav class="toc" aria-label="目次">
+    <h2>目次</h2>
+    <ol>
+      <li><a href="#s1">現在の販売状況と表示義務について</a></li>
+      <li><a href="#s2">事業者に関する情報（自主開示）</a></li>
+      <li><a href="#s3">将来、有料サービスを開始した場合の表示事項</a></li>
+      <li><a href="#s4">レシピ・コスト表示に関するご案内</a></li>
+      <li><a href="#s5">お問い合わせ先</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section id="s1">
+    <h2><span class="num">1</span>現在の販売状況と表示義務について</h2>
+    <p><span class="pill none">現在：有料販売なし</span> <span class="pill none">課金なし</span> <span class="pill none">広告なし</span></p>
+    <p>特定商取引法の通信販売に関する規定（事業者名・所在地・連絡先・販売価格・支払方法・引渡し時期・返品の可否等の表示義務）は、事業者が商品の販売または役務の提供を<strong>有償の取引として行う場合</strong>に適用されます。</p>
+    <p>本アプリは現在、利用者から対価を受領する取引（アプリ内課金、サブスクリプション、デジタルコンテンツ・物品の販売等）を一切行っておらず、有料の通信販売に該当する取引が存在しません。したがって、<strong>現時点において当方が特定商取引法に基づき表示すべき事項は発生していません。</strong></p>
+    <div class="note">
+      <strong>有料サービスを開始する場合：</strong>将来、サブスクリプションその他の有料サービスを開始する際には、提供開始までに本ページを改定し、販売事業者・運営統括責任者・所在地・連絡先・販売価格（対価）・支払方法・支払時期・役務の提供時期・返品／解約に関する事項など、特定商取引法および同法施行規則が定める法定事項を表示します。
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <h2><span class="num">2</span>事業者に関する情報（自主開示）</h2>
+    <p>現時点では法令上の表示義務はありませんが、お問い合わせの便宜のため、運営者に関する情報を任意で開示します。</p>
+    <div class="table-scroll">
+      <table class="kv">
+        <tbody>
+          <tr>
+            <th>運営者</th>
+            <td><span class="placeholder">西村涼太郎</span></td>
+          </tr>
+          <tr>
+            <th>運営形態</th>
+            <td>個人による運営</td>
+          </tr>
+          <tr>
+            <th>お問い合わせ先（メール）</th>
+            <td><span class="placeholder">ryotaro_nr1997@gmail.com</span></td>
+          </tr>
+          <tr>
+            <th>お問い合わせ受付</th>
+            <td>上記メールアドレスにて随時受け付けます。内容に応じ、原則として遅滞なく回答します。</td>
+          </tr>
+          <tr>
+            <th>所在地・電話番号</th>
+            <td>
+              当方は個人で運営しており、現在、有料の通信販売に該当する取引を行っていないため、所在地および電話番号は本ページに掲載していません。<br>
+              <span class="small">特定商取引法に基づく事項として住所・電話番号の開示をご希望の場合は、上記メールアドレス宛にご請求ください。請求を受けた場合、当方は遅滞なく（書面または電子メールにより）これを開示します。</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      所在地・電話番号は実在の情報に基づき、ご請求に応じて開示します。本ページ上で架空の住所・電話番号を記載することはありません。
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <h2><span class="num">3</span>将来、有料サービスを開始した場合の表示事項</h2>
+    <p>当方が将来、サブスクリプション等の有料サービスを開始する場合には、本ページにおいて、提供する有料サービスの内容に応じ、次の事項を表示します（本アプリはデジタル役務であり物品の配送を伴わないため、配送に関する項目は役務の提供時期等に読み替えます）。</p>
+    <p class="muted">下表は将来表示する予定の項目の一覧であり、現時点では有料サービスが存在しないため内容は未定です。各項目は提供開始時に確定のうえ記載します。</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>表示項目</th><th>表示内容（有料サービス提供開始時に記載）</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>販売事業者（事業者の名称）</td><td><span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>運営統括責任者</td><td><span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>所在地</td><td><span class="future">提供開始時に記載</span>（請求があれば遅滞なく開示）</td></tr>
+          <tr><td>電話番号</td><td><span class="future">提供開始時に記載</span>（請求があれば遅滞なく開示）</td></tr>
+          <tr><td>メールアドレス</td><td><span class="placeholder">ryotaro_nr1997@gmail.com</span></td></tr>
+          <tr><td>サービス名・提供URL</td><td>ハジメシ（提供URLは提供開始時に記載）</td></tr>
+          <tr><td>販売価格（対価）</td><td><span class="future">提供開始時に記載</span>（各有料プランの価格を税込で表示）</td></tr>
+          <tr><td>対価以外に必要な費用</td><td>通信料等はお客様のご負担となります。詳細は<span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>申込み単位・数量</td><td><span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>受付時間</td><td>アプリ・ストアを通じて随時受付（具体的な受付条件は<span class="future">提供開始時に記載</span>）</td></tr>
+          <tr><td>支払方法</td><td>Apple（App Store）の課金システムを通じたお支払い等を予定。詳細は<span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>支払時期</td><td><span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>役務の提供時期<br><span class="small">（物品の発送・配送は伴いません）</span></td><td>お支払い手続完了後、速やかに有料機能をご利用いただけるようにする予定。詳細は<span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>申込みの有効期限</td><td><span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>自動更新・解約（定期課金の停止・内容変更）</td><td>サブスクリプションを提供する場合の自動更新の有無、解約方法、解約期限等を<span class="future">提供開始時に記載</span>（App Storeのサブスクリプション管理を通じた解約方法を含む）</td></tr>
+          <tr><td>返品・キャンセル（契約成立後の取扱い）</td><td>デジタル役務の性質上、提供開始後の返品・返金の可否および条件を<span class="future">提供開始時に記載</span>。なお、App Store経由の購入については、Appleの返金ポリシーが適用される場合があります。</td></tr>
+          <tr><td>動作環境</td><td>対応OS・必要環境を<span class="future">提供開始時に記載</span></td></tr>
+          <tr><td>その他（特記事項）</td><td><span class="future">提供開始時に記載</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note">
+      <strong>App Store経由の決済について：</strong>有料サービスをApp Storeのアプリ内課金で提供する場合、決済・課金・サブスクリプション管理・返金の一部はApple社の仕組みおよびポリシーに従います。具体的な取扱いは、提供開始時に本ページで明示します。
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <h2><span class="num">4</span>レシピ・コスト表示に関するご案内</h2>
+    <p>本アプリのレシピには、電子レンジで生肉・卵などを加熱する手順が含まれ、各レシピに安全にお召し上がりいただくための注記を掲載しています。また、レシピには、生成AIが作成した下書きを含むものがあります。最終的な加熱状態・食材の状態のご確認は、お客様ご自身でお願いいたします（詳細は<a href="terms.html">利用規約</a>をご覧ください）。</p>
+    <p>一部のレシピに表示する「外食と比べて約〇円お得」等のコスト表示は、当方が一定の前提条件（参照する外食価格・分量等）に基づいて算出した<strong>目安</strong>です。当方は当該表示の算出根拠を保持しており、表示は誇大・不当な表示とならないよう運用します。実際の費用は、ご購入される食材・店舗・地域・時期等により変動します。</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <h2><span class="num">5</span>お問い合わせ先</h2>
+    <p>本表記に関するご質問、特定商取引法に基づく事項（所在地・電話番号等）の開示のご請求、その他のお問い合わせは、下記までご連絡ください。</p>
+    <div class="table-scroll">
+      <table class="kv">
+        <tbody>
+          <tr><th>運営者</th><td><span class="placeholder">西村涼太郎</span></td></tr>
+          <tr><th>連絡先</th><td><span class="placeholder">ryotaro_nr1997@gmail.com</span></td></tr>
+          <tr><th>受付方法</th><td>上記メールアドレス宛にご連絡ください。メールにて随時受け付けます。</td></tr>
+          <tr><th>準拠法・管轄</th><td>本アプリに関して紛争が生じた場合は、<span class="placeholder">運営者の住所地を管轄する地方裁判所</span>を第一審の専属的合意管轄裁判所とします（詳細は<a href="terms.html">利用規約</a>のとおり）。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>制定・施行日：<span class="placeholder">2026年6月28日</span> ／ 最終改定日：<span class="placeholder">2026年6月28日</span></p>
+    <p>ハジメシ 特定商取引法に基づく表記 ／ 運営者：<span class="placeholder">西村涼太郎</span></p>
+  </footer>
+
+</div>
+</body>
+</html>
