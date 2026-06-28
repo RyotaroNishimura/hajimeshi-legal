@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ハジメシ プライバシーポリシー</title>
+<style>
+  :root {
+    --ink: #2b2118;
+    --sub: #6b5d4f;
+    --accent: #d9772f;
+    --accent-soft: #fbf1e6;
+    --line: #ece3d8;
+    --bg: #fffdfa;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+                 "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+    line-height: 1.85;
+    font-size: 16px;
+    letter-spacing: 0.01em;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+  }
+  header.hero {
+    background: linear-gradient(160deg, #fff7ee 0%, #fdeede 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 44px 20px 36px;
+    text-align: center;
+  }
+  header.hero .badge {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  header.hero h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    font-weight: 800;
+  }
+  header.hero p {
+    margin: 0;
+    color: var(--sub);
+    font-size: 14px;
+  }
+  .meta {
+    max-width: 760px;
+    margin: 24px auto 0;
+    padding: 0 20px;
+    color: var(--sub);
+    font-size: 13px;
+  }
+  .meta span { display: inline-block; margin-right: 16px; }
+  .lead {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-top: 28px;
+    font-size: 15px;
+  }
+  .lead p { margin: 0 0 10px; }
+  .lead p:last-child { margin-bottom: 0; }
+  nav.toc {
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-top: 22px;
+  }
+  nav.toc h2 {
+    margin: 0 0 10px;
+    font-size: 14px;
+    color: var(--accent);
+    letter-spacing: 0.06em;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding-left: 1.3em;
+    columns: 2;
+    column-gap: 28px;
+    font-size: 14px;
+  }
+  nav.toc li { margin-bottom: 4px; break-inside: avoid; }
+  nav.toc a { color: var(--ink); text-decoration: none; }
+  nav.toc a:hover { color: var(--accent); text-decoration: underline; }
+  section {
+    margin-top: 34px;
+    scroll-margin-top: 16px;
+  }
+  section h2 {
+    font-size: 19px;
+    font-weight: 800;
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-soft);
+  }
+  section h2 .num {
+    color: var(--accent);
+    margin-right: 10px;
+    font-variant-numeric: tabular-nums;
+  }
+  section h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 22px 0 8px;
+    color: var(--ink);
+  }
+  p { margin: 0 0 12px; }
+  ul, ol.body { margin: 0 0 12px; padding-left: 1.4em; }
+  li { margin-bottom: 6px; }
+  .muted { color: var(--sub); font-size: 14px; }
+  .note {
+    background: var(--accent-soft);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 12px 16px;
+    margin: 14px 0;
+    font-size: 14px;
+  }
+  .placeholder {
+    background: #fff3d6;
+    border: 1px dashed #e0a93b;
+    border-radius: 6px;
+    padding: 1px 7px;
+    font-weight: 700;
+    color: #8a5a00;
+    white-space: nowrap;
+  }
+  .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 14px;
+    font-size: 14px;
+    min-width: 480px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: var(--accent-soft);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  td .small { color: var(--sub); font-size: 13px; }
+  .pill {
+    display: inline-block;
+    background: #eef6ee;
+    color: #2f7d3a;
+    border: 1px solid #cfe6d0;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+  .pill.none {
+    background: #f3eef6;
+    color: #6b4d8a;
+    border-color: #ddd0e6;
+  }
+  footer.foot {
+    margin-top: 48px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    color: var(--sub);
+    font-size: 13px;
+    text-align: center;
+  }
+  a { color: var(--accent); }
+  @media (max-width: 560px) {
+    body { font-size: 15px; }
+    nav.toc ol { columns: 1; }
+    header.hero h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="badge">PRIVACY POLICY</span>
+  <h1>ハジメシ プライバシーポリシー</h1>
+  <p>電子レンジレシピアプリ「ハジメシ」における個人情報の取扱いについて</p>
+</header>
+
+<div class="meta">
+  <span>制定・施行日：<span class="placeholder">【施行日／YYYY年MM月DD日】</span></span>
+  <span>最終改定日：<span class="placeholder">【最終改定日／YYYY年MM月DD日】</span></span>
+</div>
+
+<div class="wrap">
+
+  <div class="lead">
+    <p><span class="placeholder">【運営者名】</span>（以下「当方」といいます。）は、当方が提供するスマートフォン向けアプリケーション「ハジメシ」（以下「本アプリ」といいます。）において、利用者の個人情報を含む情報（以下「利用者情報」といいます。）を、本ポリシーに従って取り扱います。</p>
+    <p>本アプリは、料理初心者の方が電子レンジで安全に調理できることを目的とした、全機能無料・課金なし・広告なしのアプリです。当方は個人で本アプリを運営しています。本ポリシーは、個人情報の保護に関する法律（個人情報保護法）その他の関係法令およびApple社の要求事項を踏まえて定めています。</p>
+  </div>
+
+  <nav class="toc" aria-label="目次">
+    <h2>目次</h2>
+    <ol>
+      <li><a href="#s1">取得する情報</a></li>
+      <li><a href="#s2">利用目的</a></li>
+      <li><a href="#s3">第三者提供の有無</a></li>
+      <li><a href="#s4">外部送信先・処理の委託</a></li>
+      <li><a href="#s5">保存期間</a></li>
+      <li><a href="#s6">安全管理措置</a></li>
+      <li><a href="#s7">利用者の権利（開示・訂正・削除等）</a></li>
+      <li><a href="#s8">アカウント削除の方法</a></li>
+      <li><a href="#s9">Cookie・トラッキングについて</a></li>
+      <li><a href="#s10">未成年の方の利用</a></li>
+      <li><a href="#s11">レシピ内容と安全に関する注意</a></li>
+      <li><a href="#s12">本ポリシーの改定</a></li>
+      <li><a href="#s13">お問い合わせ先</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section id="s1">
+    <h2><span class="num">1</span>取得する情報</h2>
+    <p>当方は、本アプリの提供にあたり、次の情報を取得します。本アプリは、ここに記載した範囲を超えて利用者情報を取得することはありません。</p>
+
+    <h3>(1) アカウントに関する情報</h3>
+    <ul>
+      <li><strong>匿名ユーザーID</strong>：本アプリのご利用開始時に、お客様が個別の登録手続きを行うことなく、端末ごとに自動で発行される識別子です。氏名等の入力は不要です。</li>
+      <li><strong>メールアドレス</strong>：機種変更時のデータ引き継ぎなどのために、お客様が任意で「メールでのログイン」を選択された場合に限り取得します。本人確認は、ご入力いただいたメールアドレス宛に送信するワンタイムパスワード（OTP）により行います。メールでのログインを利用されない場合、メールアドレスを取得することはありません。</li>
+    </ul>
+    <p class="muted">※ Appleでサインインする機能は、現在提供していません（無効化しています）。</p>
+
+    <h3>(2) プロフィール設定（任意）</h3>
+    <p>レシピの調整・表示のためにお客様が設定する情報です。設定は任意です。</p>
+    <ul>
+      <li>表示名（任意）</li>
+      <li>世帯人数</li>
+      <li>ご自宅の電子レンジの出力（W数）</li>
+      <li>調理レベル</li>
+      <li>除外したい食材（アレルギー・苦手食材など）</li>
+    </ul>
+
+    <h3>(3) 「できた記録」（調理ログ）</h3>
+    <p>お客様が調理を記録された際に保存される情報です。</p>
+    <ul>
+      <li>レシピID</li>
+      <li>記録した日時</li>
+      <li>評価</li>
+      <li>メモ</li>
+      <li>写真のURL（お客様が料理写真を登録された場合）</li>
+      <li>初回調理かどうかのフラグ</li>
+    </ul>
+
+    <h3>(4) お気に入り</h3>
+    <ul>
+      <li>お客様がお気に入りに登録したレシピの情報</li>
+    </ul>
+
+    <h3>(5) 利用イベントログ</h3>
+    <ul>
+      <li>本アプリの改善のために、当方が自前で計測する利用イベント（イベント名およびイベントに付随するプロパティ）。第三者の解析SDKは使用していません。</li>
+    </ul>
+
+    <div class="note">
+      <strong>取得しない情報：</strong>当方は、広告識別子（IDFA）、トラッキング許可（ATT）に基づく追跡、位置情報、連絡先（アドレス帳）、健康・医療に関する情報を取得しません。
+    </div>
+
+    <h3>(6) 今後取得を予定している情報</h3>
+    <p class="muted">本アプリの機能拡張に伴い、将来的に次の情報を取り扱う場合があります。実際の取得開始時には、必要に応じて本ポリシーを改定します。</p>
+    <ul class="muted">
+      <li>週間献立・買い物リスト機能に関する情報（提供開始時）</li>
+      <li>料理写真の画像データ（クラウドストレージへの保存機能を提供する場合）</li>
+    </ul>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <h2><span class="num">2</span>利用目的</h2>
+    <p>当方は、取得した利用者情報を、次の目的のために利用します。</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>情報</th><th>利用目的</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>匿名ユーザーID</td>
+            <td>本アプリの利用者を識別し、お客様のデータ（プロフィール・記録・お気に入り等）を端末・アカウントに紐づけて提供するため。</td>
+          </tr>
+          <tr>
+            <td>メールアドレス</td>
+            <td>メールでのログイン（OTPによる本人確認）、機種変更時等のデータ引き継ぎ、必要な場合の重要なお知らせの連絡のため。</td>
+          </tr>
+          <tr>
+            <td>プロフィール設定</td>
+            <td>電子レンジの出力・世帯人数・調理レベル・除外食材等に応じて、レシピの分量・加熱時間・表示内容を最適化するため。</td>
+          </tr>
+          <tr>
+            <td>できた記録（調理ログ）・お気に入り</td>
+            <td>調理履歴・評価・メモ・写真の表示および管理、お気に入りの保存・表示など、本アプリの基本機能を提供するため。</td>
+          </tr>
+          <tr>
+            <td>利用イベントログ</td>
+            <td>本アプリの利用状況を把握し、機能改善・不具合の発見と修正・品質向上に役立てるため。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">当方は、上記の目的の範囲を超えて利用者情報を利用しません。利用目的を変更する場合は、変更後の目的をお客様に通知し、または本ポリシー上で公表します。</p>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <h2><span class="num">3</span>第三者提供の有無</h2>
+    <p><span class="pill none">現状：第三者提供なし</span></p>
+    <p>当方は、現在、お客様の個人データを第三者に提供していません。当方が利用者情報を第三者に販売・提供することはありません。</p>
+    <p>ただし、次のいずれかに該当する場合には、法令に従い個人データを提供することがあります。</p>
+    <ul>
+      <li>お客様ご本人の同意がある場合</li>
+      <li>法令に基づく場合（裁判所・警察等の公的機関から法令に基づき開示を求められた場合を含みます）</li>
+      <li>人の生命・身体または財産の保護のために必要があり、本人の同意を得ることが困難な場合</li>
+    </ul>
+    <p class="muted">なお、次条に記載するクラウドサービス事業者は「第三者」ではなく、当方の指示に基づいてデータを取り扱う「委託先」です（個人情報保護法上の第三者提供には該当しません）。</p>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <h2><span class="num">4</span>外部送信先・処理の委託</h2>
+    <p>当方は、本アプリの運営に必要なデータの保存・処理を、次のクラウドサービス事業者に委託しています。本アプリから送信される利用者情報は、当該事業者のサーバーにのみ送信されます。</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>委託先・送信先</th><th>内容</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Supabase<br><span class="small">（データベース・認証・サーバー処理の基盤）</span></td>
+            <td>
+              本アプリで取り扱う利用者情報（アカウント情報、プロフィール、できた記録、お気に入り、利用イベントログ等）の保存および処理を委託しています。<br>
+              <strong>ホスティングリージョン：</strong>東京リージョン（ap-northeast-1／日本国内）。<br>
+              データは当方の管理下にある同事業者の環境で取り扱われ、当方の利用目的の達成に必要な範囲でのみ処理されます。
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <strong>広告・分析・トラッキング目的の外部送信はありません。</strong>本アプリは、第三者の分析SDK・広告SDK・トラッキングSDKを一切組み込んでおらず、これらの目的で利用者情報を外部に送信することはありません。
+    </div>
+    <p class="muted">当方は、委託先に対し、個人データの安全管理が図られるよう必要かつ適切な監督を行います。</p>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <h2><span class="num">5</span>保存期間</h2>
+    <ul>
+      <li>当方は、利用者情報を、上記の利用目的の達成に必要な期間、本アプリの提供が継続する間、保存します。</li>
+      <li>お客様が本アプリ内でアカウントの削除を行った場合、関連するデータは速やかに削除されます（詳細は「8. アカウント削除の方法」をご覧ください）。</li>
+      <li>メールでのログイン時に送信するワンタイムパスワード（OTP）は、認証の有効期限が経過すると無効となります。</li>
+      <li>法令により保存が義務付けられている情報がある場合には、当該法令で定められた期間保存します。</li>
+    </ul>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <h2><span class="num">6</span>安全管理措置</h2>
+    <p>当方は、利用者情報の漏えい・滅失・毀損の防止その他の安全管理のために、次の措置を講じます。</p>
+    <ul>
+      <li><strong>通信の保護：</strong>本アプリとサーバー間の通信は暗号化（TLS）により保護します。</li>
+      <li><strong>アクセス制御：</strong>データベースへのアクセスは、認証されたアカウント本人のデータに限定されるよう、行レベルのアクセス制御等により制限します。</li>
+      <li><strong>認証：</strong>メールでのログインは、ワンタイムパスワード（OTP）による本人確認を採用しています。</li>
+      <li><strong>最小限の取得：</strong>本ポリシーに記載した範囲を超えて利用者情報を取得せず、不要な情報を持たない設計としています。</li>
+      <li><strong>委託先の監督：</strong>データの保存・処理を委託する事業者について、安全管理が図られるよう必要かつ適切な監督を行います。</li>
+    </ul>
+  </section>
+
+  <!-- 7 -->
+  <section id="s7">
+    <h2><span class="num">7</span>利用者の権利（開示・訂正・削除等）</h2>
+    <p>お客様は、当方が保有するご自身の個人データについて、法令に基づき、次の請求を行うことができます。</p>
+    <ul>
+      <li><strong>開示：</strong>当方が保有するご自身の個人データの開示を求めることができます。</li>
+      <li><strong>訂正・追加・削除：</strong>内容が事実でない場合等に、訂正・追加・削除を求めることができます。プロフィール設定や「できた記録」等の多くは、本アプリ内でお客様ご自身が編集・削除できます。</li>
+      <li><strong>利用停止・消去・第三者提供の停止：</strong>法令で定める要件を満たす場合に、利用の停止・消去等を求めることができます。</li>
+    </ul>
+    <p>これらの請求は、下記「13. お問い合わせ先」までご連絡ください。当方は、ご本人からの請求であることを確認のうえ、法令に従い、合理的な期間内に対応します。</p>
+    <p class="muted">なお、ご自身のデータの削除をご希望の場合は、本アプリ内のアカウント削除機能をご利用いただくのが最も簡単です（次条参照）。</p>
+  </section>
+
+  <!-- 8 -->
+  <section id="s8">
+    <h2><span class="num">8</span>アカウント削除の方法</h2>
+    <p><span class="pill">アプリ内で削除可能</span></p>
+    <p>本アプリには、<strong>アプリ内からご自身でアカウントを削除する機能</strong>を実装しています。アカウントを削除すると、当方のサーバー上に保存された関連データ（プロフィール、できた記録、お気に入り、利用イベントログ、登録されている場合はメールアドレス等）は、連動して自動的に削除されます。</p>
+    <h3>削除の手順</h3>
+    <ol class="body">
+      <li>本アプリの設定画面を開きます。</li>
+      <li>「アカウント削除」を選択します。</li>
+      <li>確認のうえ削除を実行すると、関連データの削除処理が行われます。</li>
+    </ol>
+    <p class="muted">削除されたデータは原則として復元できませんので、ご注意ください。なお、アプリ内での操作が難しい場合は、下記「13. お問い合わせ先」までご連絡いただければ、削除のご請求を承ります。</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="s9">
+    <h2><span class="num">9</span>Cookie・トラッキングについて</h2>
+    <p><span class="pill none">トラッキングなし</span></p>
+    <p>本アプリは、広告や行動分析を目的としたトラッキングを行いません。具体的には、次のとおりです。</p>
+    <ul>
+      <li>広告識別子（IDFA）の利用、およびATT（アプリのトラッキングの透明性）に基づく追跡を行いません。</li>
+      <li>第三者の広告SDK・分析SDK・トラッキングSDKを組み込んでいません。</li>
+      <li>お客様を本アプリ外のサービスやWebサイトをまたいでトラッキングするためのCookie等は使用しません。</li>
+    </ul>
+    <p class="muted">なお、本アプリは、機能改善のために当方が自前で計測する利用イベントログを取得しますが、これは本アプリ内での利用状況の把握に限られ、第三者への提供や広告目的での利用は行いません。</p>
+  </section>
+
+  <!-- 10 -->
+  <section id="s10">
+    <h2><span class="num">10</span>未成年の方の利用</h2>
+    <p>未成年の方も本アプリをご利用いただけます。未成年の方が本アプリを利用される場合（特にメールでのログインなどメールアドレスをご提供いただく場合）は、保護者の方の同意を得たうえでご利用ください。当方は、保護者の方からお子様の個人情報の確認・削除等のご依頼があった場合、下記「13. お問い合わせ先」を通じて適切に対応します。</p>
+  </section>
+
+  <!-- 11 -->
+  <section id="s11">
+    <h2><span class="num">11</span>レシピ内容と安全に関する注意</h2>
+    <p>本アプリのレシピには、電子レンジで生肉・卵などを加熱する手順が含まれます。各レシピには、安全にお召し上がりいただくための注記（加熱完了の目安となる中心部のサイン、赤みが残る場合の追加加熱、突沸・破裂への注意、お直しの方法など）を掲載しています。調理の際は、これらの注記に従ってください。</p>
+    <p>また、本アプリのレシピには、AIが生成した下書きを含むものがあり、当方がすべてのレシピを実際に調理して検証しているわけではありません。レシピの「外食と比べて約〇円お得」等のコスト表示は、目安としてご参照ください。最終的な加熱状態の確認・食材の状態の確認はお客様ご自身でお願いいたします。</p>
+    <p class="muted">本項は、本アプリの内容に関するご案内です。食物アレルギー等に関わる「除外したい食材」の設定は、前述のとおりプロフィール設定としてお客様が任意で登録できますが、安全のため、実際の食材表示・成分はお客様ご自身でもご確認ください。</p>
+  </section>
+
+  <!-- 12 -->
+  <section id="s12">
+    <h2><span class="num">12</span>本ポリシーの改定</h2>
+    <p>当方は、法令の変更や本アプリの機能追加・変更に応じて、本ポリシーを改定することがあります。重要な変更を行う場合には、本アプリ内での表示その他の適切な方法によりお知らせします。改定後の本ポリシーは、本アプリ内または所定の場所に掲載した時点から効力を生じます。</p>
+  </section>
+
+  <!-- 13 -->
+  <section id="s13">
+    <h2><span class="num">13</span>お問い合わせ先</h2>
+    <p>本ポリシーに関するご質問、開示・訂正・削除等のご請求、その他個人情報の取扱いに関するお問い合わせは、下記までご連絡ください。</p>
+    <div class="table-scroll">
+      <table>
+        <tbody>
+          <tr><th>運営者</th><td><span class="placeholder">【運営者名（個人名または屋号）】</span></td></tr>
+          <tr><th>連絡先</th><td><span class="placeholder">【お問い合わせ用メールアドレス】</span></td></tr>
+          <tr><th>受付方法</th><td>上記メールアドレス宛にご連絡ください。<span class="placeholder">【受付窓口・受付時間等があれば記載】</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>制定・施行日：<span class="placeholder">【施行日】</span> ／ 最終改定日：<span class="placeholder">【最終改定日】</span></p>
+    <p>ハジメシ プライバシーポリシー</p>
+  </footer>
+
+</div>
+</body>
+</html>
